@@ -1,0 +1,68 @@
+{
+  "generatedAt": "2026-12-12T09:35:02.909Z",
+  "occupationId": "01",
+  "skills": [
+    {
+      "id": "skillsmp-unnoo-zsxq-skill-skills-zsxq-shared",
+      "name": "zsxq-shared",
+      "author": "unnoo",
+      "stars": 0,
+      "description": "SkillsMP public sitemap skill from unnoo/zsxq-skill. Mirrored from the public SkillsMP sitemap for browsing and indexing.",
+      "tags": [
+        "skillsmp",
+        "sitemap",
+        "zsxq",
+        "shared"
+      ],
+      "updatedAt": "1783504629",
+      "occupationId": "01",
+      "skillsmpUrl": "https://skillsmp.com/creators/unnoo/zsxq-skill/skills-zsxq-shared",
+      "source": "skillsmp-sitemap",
+      "secureScore": 84,
+      "auditStatus": "needs_review"
+    },
+    {
+      "id": "skillsmp-lobehub-lobehub-agents-skills-zustand",
+      "name": "zustand",
+      "author": "lobehub",
+      "stars": 0,
+      "description": "SkillsMP public sitemap skill from lobehub/lobehub. Mirrored from the public SkillsMP sitemap for browsing and indexing.",
+      "tags": [
+        "skillsmp",
+        "sitemap",
+        "lobehub",
+        "agents",
+        "zustand"
+      ],
+      "updatedAt": "1783504629",
+      "occupationId": "01",
+      "skillsmpUrl": "https://skillsmp.com/creators/lobehub/lobehub/agents-skills-zustand",
+      "source": "skillsmp-sitemap",
+      "secureScore": 84,
+      "auditStatus": "needs_review"
+    },
+    {
+      "id": "skillsmp-onedragon-anything-zenlesszonezero-onedragon-skills-zzz-one-dragon-player",
+      "name": "zzz-one-dragon-player",
+      "author": "onedragon-anything",
+      "stars": 0,
+      "description": "SkillsMP public sitemap skill from onedragon-anything/zenlesszonezero-onedragon. Mirrored from the public SkillsMP sitemap for browsing and indexing.",
+      "tags": [
+        "skillsmp",
+        "sitemap",
+        "zenlesszonezero",
+        "onedragon",
+        "zzz",
+        "one",
+        "dragon",
+        "player"
+      ],
+      "updatedAt": "1797068101",
+      "occupationId": "01",
+      "skillsmpUrl": "https://skillsmp.com/creators/onedragon-anything/zenlesszonezero-onedragon/skills-zzz-one-dragon-player",
+      "source": "skillsmp-sitemap",
+      "secureScore": 84,
+      "auditStatus": "needs_review"
+    }
+  ]
+}
